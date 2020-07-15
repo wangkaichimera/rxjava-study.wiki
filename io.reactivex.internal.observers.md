@@ -1,3 +1,6 @@
+
 BlockingBaseObserver:CountDownLatch为父类，锁线程直到倒计数为0才触发线程继续执行。
 BlockingFirstObserver:BlockingBaseObserver为父类，上锁直到upstream singal第一个值
 BlockingLastObserver:BlockingBaseObserver为父类,记录最后发射的值，直到onComplete调用countDown()解锁后，执行blockingGet返回最后发射的值。
+BlockingMultiObserver:TODO
+> https://mcxiaoke.gitbooks.io/rxdocs/content/operators/Blocking-Observable-Operators.html
