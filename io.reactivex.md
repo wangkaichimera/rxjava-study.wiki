@@ -18,10 +18,15 @@ Single:[Single.java(V2)](https://github.com/ReactiveX/RxJava/blob/2.x/src/main/j
 
 
 [Source](https://www.cnblogs.com/toUpdating/p/9551247.html)
+
 RxJava 2 features several base classes you can discover operators on:
 
 io.reactivex.Flowable: 0..N flows, supporting Reactive-Streams and backpressure
+
 io.reactivex.Observable: 0..N flows, no backpressure,
+
 io.reactivex.Single: a flow of exactly 1 item or an error,
+
 io.reactivex.Completable: a flow without items but only a completion or error signal,
+
 io.reactivex.Maybe: a flow with no items, exactly one item or an error.
